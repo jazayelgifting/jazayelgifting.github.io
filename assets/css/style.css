@@ -182,3 +182,6 @@ body[data-env=hos] .sc{color:#1d1a2b}
 }
 @media (max-width:560px){.tl{grid-template-columns:1fr}#steps{overflow-x:auto}.pg,.parts.noimg .pg{grid-template-columns:1fr 1fr}.sil{opacity:.3}.nav button{width:40px;height:40px}}
 @media (prefers-reduced-motion:reduce){.intro.sc .sil{animation:none}}
+
+.est{font-size:13px;line-height:1.6;color:var(--gold);border:1px dashed var(--line);border-radius:12px;padding:8px 12px}
+.dims.tq span:after{content:" · مم تقريباً"}
