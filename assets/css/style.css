@@ -186,3 +186,8 @@ body[data-env=hos] .sc{color:#1d1a2b}
 
 .est{font-size:13px;line-height:1.6;color:var(--gold);border:1px dashed var(--line);border-radius:12px;padding:8px 12px}
 .dims.tq span:after{content:" · مم تقريباً"}
+
+.rev{margin-top:1.1rem;padding:.9rem 1rem;border-radius:14px;background:color-mix(in oklab,var(--ink,#fff) 6%,transparent);border-inline-start:3px solid #8a55d6}
+.rev>span{display:block;font-size:.72rem;letter-spacing:.04em;opacity:.7;margin-bottom:.35rem}
+.rev ul{margin:0;padding-inline-start:1.1rem;display:grid;gap:.25rem;font-size:.92rem;line-height:1.55}
+.rev small{display:block;margin-top:.5rem;font-size:.74rem;opacity:.65;line-height:1.5}
