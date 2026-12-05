@@ -225,3 +225,49 @@ body[data-env=hos] .sc{color:#1d1a2b}
 .bend .btn.pri{background:#fff;color:#5b2fa8}.bend .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
 @media (max-width:760px){.babout{grid-template-columns:1fr}.babout .bside{display:none}.bvm{grid-template-columns:1fr;overflow:auto}.bvalues .vg{grid-template-columns:1fr 1fr}.bquote .qbox{top:28%}}
 .bend .eb{display:flex;gap:12px}
+
+/* ===================== one brand spirit across the whole presentation ===================== */
+body{background:#f6f3fa}
+#env{display:none}
+body.light{--ink:#2a1a4d;--sub:rgba(42,26,77,.72);--line:rgba(155,93,224,.22);--card:rgba(155,93,224,.07);--gold:#9b5de0}
+body.light .kick,body.light dt{color:#9b5de0}
+body.light .tag,body.light .cl{color:#9b5de0}
+body.light .btn.pri{background:#9b5de0;color:#fff}
+body.light .btn.ghost{border-color:rgba(155,93,224,.45);color:#5b2fa8}
+body.light .vw{background:radial-gradient(80% 70% at 50% 45%,#fff,rgba(255,255,255,.4) 70%)}
+#bot{background:none!important}
+body.light #bot{background:none!important}
+.sc:not(.br)::after{display:none;content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(22px,3.4vh,38px);pointer-events:none;z-index:0;opacity:.9;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 290 160'%3E%3Cg fill='%239b5de0'%3E%3Cpath d='M0 8h130v86L0 104z'/%3E%3Cpath d='M0 116h130v34H0z'/%3E%3Cpath d='M145 8h130v28H145z'/%3E%3Cpath d='M145 58l130-12v104H145z'/%3E%3C/g%3E%3C/svg%3E") repeat-x left bottom/auto 100%}
+#wipe.w-brand{background:#9b5de0}
+.sc.intro .sils{opacity:.5}.sc.intro .halo{display:none}
+.cbig{color:rgba(155,93,224,.12)!important;-webkit-text-stroke:0!important}
+.door .dsh{background:linear-gradient(0deg,rgba(91,47,168,.92),rgba(91,47,168,.15) 60%,rgba(91,47,168,0))!important}
+.door .dtx{color:#fff}
+
+/* ===================== Jazayel motion layer ===================== */
+.br .band{display:none}
+#jzband{position:fixed;left:0;right:0;bottom:0;height:clamp(30px,4.6vh,54px);display:flex;gap:0;z-index:4;pointer-events:none;color:#9b5de0;overflow:hidden;opacity:.95}
+#jzband i{flex:0 0 auto;height:100%;display:block;padding:0 3px}#jzband svg{height:100%;width:auto;display:block}
+body.jzdark #jzband{color:#fff}
+#jzmarks{position:fixed;inset:0;pointer-events:none;z-index:0}
+#jzmarks b{position:absolute;color:rgba(155,93,224,.13);display:block}
+#jzmarks .m0{width:22vmin;top:9%;left:4%}#jzmarks .m1{width:12vmin;top:60%;left:12%}#jzmarks .m2{width:16vmin;top:14%;right:6%}#jzmarks .m3{width:9vmin;bottom:16%;right:20%}
+body.jzdark #jzmarks b{color:rgba(255,255,255,.14)}
+#jzglow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;
+  background:radial-gradient(closest-side,rgba(155,93,224,.16),rgba(155,93,224,0));mix-blend-mode:multiply}
+body.jzdark #jzglow{background:radial-gradient(closest-side,rgba(255,255,255,.14),rgba(255,255,255,0));mix-blend-mode:screen}
+#scenes{z-index:2}
+#wipe.w-brand{background:#9b5de0;color:#fff}
+#wipe .wt{position:absolute;left:0;right:0;bottom:0;height:22vh;display:flex;overflow:hidden}#wipe .wt i{flex:0 0 auto;height:100%;padding:0 6px}#wipe .wt svg{height:100%;width:auto;color:rgba(255,255,255,.9)}
+#wipe .wl{position:absolute;left:50%;top:40%;width:18vmin;margin:-9vmin 0 0 -9vmin;color:#fff}
+.door,.kc{transform-style:preserve-3d;will-change:transform;transition:box-shadow .4s}
+.door:hover,.kc:hover{box-shadow:0 24px 60px -20px rgba(91,47,168,.55),0 0 0 2px #9b5de0}
+#prog i{background:linear-gradient(90deg,#9b5de0,#c8a5f5)!important}
+.sc h1 .w,.sc h2 .w{transition:color .3s}
+@media (prefers-reduced-motion:reduce){#jzglow,#jzmarks{display:none}}
+
+#jzband{z-index:9}#bot{bottom:clamp(30px,4.6vh,54px)}
+body.light .logo path{fill:#9b5de0;stroke:#9b5de0}body.light .intro .en{color:#9b5de0}body.light .intro .rule{background:#9b5de0}
+.sc{padding-bottom:clamp(30px,4.6vh,54px)}
+.e-con .kick{font-family:var(--en)!important;letter-spacing:.3em}
