@@ -228,7 +228,7 @@ body[data-env=hos] .sc{color:#1d1a2b}
 
 /* ===================== one brand spirit across the whole presentation ===================== */
 body{background:#f6f3fa}
-#env{display:none}
+#env{display:none}body.atm #env{display:block}
 body.light{--ink:#2a1a4d;--sub:rgba(42,26,77,.72);--line:rgba(155,93,224,.22);--card:rgba(155,93,224,.07);--gold:#9b5de0}
 body.light .kick,body.light dt{color:#9b5de0}
 body.light .tag,body.light .cl{color:#9b5de0}
@@ -271,3 +271,11 @@ body.jzdark #jzglow{background:radial-gradient(closest-side,rgba(255,255,255,.14
 body.light .logo path{fill:#9b5de0;stroke:#9b5de0}body.light .intro .en{color:#9b5de0}body.light .intro .rule{background:#9b5de0}
 .sc{padding-bottom:clamp(30px,4.6vh,54px)}
 .e-con .kick{font-family:var(--en)!important;letter-spacing:.3em}
+
+/* collection openings: each collection's own atmosphere, in Jazayel's frame */
+body.atm #jzglow{mix-blend-mode:screen;background:radial-gradient(closest-side,rgba(255,255,255,.12),rgba(255,255,255,0))}
+body.atm .cbig{color:rgba(255,255,255,.08)!important}
+body.atm:not(.light) .kick,body.atm:not(.light) .cl{color:#d9c2ff}
+#wipe.w-win{background:linear-gradient(120deg,#22305a,#141a2c)}#wipe.w-her{background:#5a1a1e}#wipe.w-hos{background:#e9b8c6;color:#7a2747}
+#wipe.w-con{background:#1c2633}#wipe.w-emp{background:#2a1450}#wipe.w-cal{background:#2c2236}#wipe.w-bag{background:#3a2716}
+#jzmarks b{color:rgba(155,93,224,.08)}body.jzdark #jzmarks b{color:rgba(255,255,255,.07)}#jzmarks svg{width:100%;height:auto;display:block}
