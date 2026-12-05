@@ -279,3 +279,7 @@ body.atm:not(.light) .kick,body.atm:not(.light) .cl{color:#d9c2ff}
 #wipe.w-win{background:linear-gradient(120deg,#22305a,#141a2c)}#wipe.w-her{background:#5a1a1e}#wipe.w-hos{background:#e9b8c6;color:#7a2747}
 #wipe.w-con{background:#1c2633}#wipe.w-emp{background:#2a1450}#wipe.w-cal{background:#2c2236}#wipe.w-bag{background:#3a2716}
 #jzmarks b{color:rgba(155,93,224,.08)}body.jzdark #jzmarks b{color:rgba(255,255,255,.07)}#jzmarks svg{width:100%;height:auto;display:block}
+/* winter kits sit on a deep night background: all text in white */
+body.wink{--ink:#fff;--sub:rgba(255,255,255,.82);--line:rgba(255,255,255,.22);--card:rgba(255,255,255,.08);--gold:#fff}
+body.wink .kick,body.wink dt,body.wink .tag,body.wink .cl,body.wink .in,body.wink h1,body.wink h2,body.wink h3,body.wink p,body.wink b,body.wink span,body.wink .crumb,body.wink #crumb{color:#fff}
+body.wink .chip,body.wink .btn.ghost,body.wink .seg button{color:#fff;border-color:rgba(255,255,255,.35)}
